@@ -1,8 +1,8 @@
 {
-  "bakedAt": "2026-12-18T10:09:46.089Z",
+  "bakedAt": "2026-12-19T09:42:51.024Z",
   "bakeDate": "2026-10-11",
   "windowsBakedAt": "2026-10-11T14:59:23.395Z",
-  "rooftopsBakedAt": "2026-12-18T10:09:46.088Z",
+  "rooftopsBakedAt": "2026-12-19T09:42:51.023Z",
   "bbox": {
     "south": 52.44,
     "west": 13.24,
@@ -22,7 +22,7 @@
     "east": 13.585
   },
   "venues": {
-    "count": 4369
+    "count": 4489
   },
   "buildings": {
     "count": 220058,
